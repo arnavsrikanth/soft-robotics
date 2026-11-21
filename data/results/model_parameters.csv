@@ -1,0 +1,9 @@
+model,parameter,estimate,units,bootstrap_2_5_percent,bootstrap_97_5_percent,at_lower_bound,at_search_bound
+neo_hookean,A0_mu,12.8340099,N,11.97247316,14.08495836,False,False
+mooney_rivlin,A0_C10,6.417004949,N,5.986236582,7.04247918,False,False
+mooney_rivlin,A0_C01,0,N,0,0,True,False
+yeoh,A0_C10,10.25634254,N,9.730649427,10.83598404,False,False
+yeoh,A0_C20,-1.740744523,N,-2.613875033,-1.135559903,False,False
+yeoh,A0_C30,0.1830032003,N,0.01551089085,0.4478269438,False,False
+ogden,A0_mu,12.58311217,N,11.79061217,13.78862603,False,False
+ogden,alpha,1.14386867,dimensionless,1.09801111,1.268211306,False,False

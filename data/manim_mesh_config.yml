@@ -1,0 +1,11 @@
+directories:
+  subdirs:
+    output: "results"
+  cache: ".manim-cache"
+camera:
+  resolution: "(1920, 1080)"
+  fps: 30
+  background_color: "#FFFFFF"
+file_writer:
+  video_codec: "libx264"
+  pixel_format: "yuv420p"

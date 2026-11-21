@@ -1,0 +1,140 @@
+{
+  "generator_version": "0.1.0",
+  "created_utc": "2026-11-21T18:26:15.265027+00:00",
+  "units": "mm",
+  "settings": {
+    "pattern": "bcc",
+    "size": [
+      43,
+      43,
+      24.324
+    ],
+    "cell-size": 8.0,
+    "strut-diameter": 0.9,
+    "wall-thickness": null,
+    "base-thickness": 0.6,
+    "resolution": 0.09,
+    "memory-limit-mib": 8192,
+    "pockets": "none",
+    "magnet-diameter": 10,
+    "magnet-thickness": 2.7,
+    "pocket-diameter-clearance": 0.3,
+    "pocket-height-clearance": 0.2,
+    "pocket-wall-thickness": 1.0,
+    "pocket-floor-thickness": 1.0,
+    "pocket-roof-thickness": 1.0,
+    "mesh-above-pockets": null,
+    "pocket-midplane-height": 11.6,
+    "require-exact-bounds": true,
+    "simplify-tolerance": 0.0,
+    "lattice-offset": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "volume_fraction": 0.08495451130549435,
+  "meshing": {
+    "grid_shape": [
+      480,
+      480,
+      273
+    ],
+    "spacing_mm": [
+      0.0899581589958159,
+      0.0899581589958159,
+      0.08975645756457565
+    ],
+    "gyroid_halo": [
+      0,
+      0,
+      0
+    ],
+    "estimated_memory_mib": 5825.9171142578125,
+    "estimated_edges_upper_bound": 8712,
+    "struts": 1152,
+    "lattice_offset_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "simplification": {
+      "enabled": false,
+      "input_triangles": 5396644,
+      "tolerance_mm": 0.0,
+      "bounds_tolerance_mm": 0.05,
+      "attempts": [],
+      "accepted": false
+    }
+  },
+  "phase": {
+    "cell_fractions": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "convention": "strut translation; gyroid coordinate offset in its equation"
+  },
+  "geometric_tolerance_mm": 0.1799163179916318,
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "finite_coordinates": true,
+    "degenerate_triangles": 0,
+    "watertight": true,
+    "consistent_winding": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "connected_components": 1,
+    "component_triangle_counts": [
+      5396644
+    ],
+    "material_bodies": 1,
+    "enclosed_cavities": 0,
+    "pocket_measurements": [],
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        43.0,
+        43.0,
+        24.323999404907227
+      ]
+    ],
+    "occupied_size_mm": [
+      43.0,
+      43.0,
+      24.323999404907227
+    ],
+    "bounds_tolerance_mm": 0.001,
+    "volume_mm3": 3820.8356025074677,
+    "surface_area_mm2": 15341.002187486165,
+    "vertices": 2697490,
+    "triangles": 5396644
+  },
+  "stl_round_trip_validated": true,
+  "elapsed_seconds": 120.4512926999887,
+  "pockets": {
+    "count": 0
+  },
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "trimesh": "5.2.0"
+  },
+  "files": {
+    "stl": "C:\\Users\\21arn\\Documents\\CMU\\24-673 Soft Robots\\soft-robotics\\lattice_generator\\meshes\\my_samples\\bcc_0p9_struts_8mm_cell_plate_no_pockets.stl",
+    "report": "C:\\Users\\21arn\\Documents\\CMU\\24-673 Soft Robots\\soft-robotics\\lattice_generator\\meshes\\my_samples\\bcc_0p9_struts_8mm_cell_plate_no_pockets.json",
+    "blend": null
+  },
+  "notes": [
+    "STL has no unit metadata; numeric coordinates are millimeters.",
+    "Grid meshing approximates surfaces; actual occupied bounds may be smaller than the clipping box.",
+    "Geometric validation does not establish support-free printability."
+  ]
+}

@@ -1,0 +1,5 @@
+model,fitted_parameters,active_parameters,positive_force_in_fitted_range,monotone_force_in_fitted_range,unavailable_displacement_predictions,unavailable_held_out_displacements,force_rmse_N,force_mae_N,force_R_squared,dH_rmse_mm,held_out_load_force_rmse_N,held_out_load_dH_rmse_mm,design_or_jacobian_condition_number
+neo_hookean,1,1,True,True,0,0,6.416255046,5.879496578,0.8612683409,2.548639156,7.618840611,2.670121427,1
+mooney_rivlin,2,1,True,True,0,0,6.416255046,5.879496578,0.8612683409,2.548639156,7.618840611,2.670121427,18.20540653
+yeoh,3,3,True,True,0,5,2.777910989,1.756299595,0.9739954709,0.9025450106,9.303931014,,58.09028452
+ogden,2,2,True,True,0,0,6.07347748,5.60601768,0.875695402,2.405104686,7.098742913,2.521411508,19.79767464

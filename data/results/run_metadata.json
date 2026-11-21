@@ -1,0 +1,32 @@
+{
+  "input_path": "C:\\Users\\21arn\\Documents\\CMU\\24-673 Soft Robots\\soft-robotics\\data\\data.csv",
+  "input_sha256": "9909e125c20809e236e0247b4b12d2cde84431a4ca4935e12a7a0427339293c8",
+  "height_mm": 43.0,
+  "area_mm2": null,
+  "provenance": "simulated",
+  "objective": "unweighted force least squares; model-specific coefficient bounds",
+  "ogden_alpha_search": [
+    -20,
+    20
+  ],
+  "yeoh_signed_coefficients": [
+    "C20",
+    "C30"
+  ],
+  "bootstrap_samples": 500,
+  "seed": 673,
+  "validation": "leave-one-target-load-out",
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "issues": [
+    "Ignored empty unnamed CSV column(s).",
+    "CSV lacks provenance labels; all rows explicitly treated as simulated for this run.",
+    "No unloaded observation: H0 and the force zero cannot be independently checked.",
+    "Missing footprint area: stress/material coefficients unavailable; force comparison remains valid as a structural fit."
+  ]
+}
