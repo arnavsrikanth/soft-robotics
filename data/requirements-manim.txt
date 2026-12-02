@@ -1,4 +1,0 @@
--r requirements.txt
-manimgl==1.7.2
-setuptools==80.9.0
-PyGLM==2.7.3
